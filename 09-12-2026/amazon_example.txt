@@ -1,0 +1,42 @@
+Amazon Payment Screen -- Epic
+
+Features:
+-----------
+CC Payment
+DC Payment
+Internet Banking
+UPI Payment
+Wallet
+COD
+
+User Stories:
+----------------
+CC Payment
+	ICICI CC -- payment gateway
+	SBI CC
+	HDFC CC
+
+UPI Payment
+	Phone pe
+	GPay
+	Paytm
+
+Tasks:
+--------
+ICICI CC -- payment gateway
+	Create an api to speak to ICICI Bank Payment gateway -- 10 hrs
+	Log the transaction -- 8 hrs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
