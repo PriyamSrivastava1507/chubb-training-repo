@@ -1,0 +1,17 @@
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\bin\Debug\net11.0-windows\Calculator.exe
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\bin\Debug\net11.0-windows\Calculator.deps.json
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\bin\Debug\net11.0-windows\Calculator.runtimeconfig.json
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\bin\Debug\net11.0-windows\Calculator.runtimeconfig.dev.json
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\bin\Debug\net11.0-windows\Calculator.dll
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\bin\Debug\net11.0-windows\Calculator.pdb
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\Calculator.AssemblyInfoInputs.cache
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\Calculator.AssemblyInfo.cs
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\Calculator.csproj.CoreCompileInputs.cache
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\Calculator.sourcelink.json
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\Calculator.dll
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\refint\Calculator.dll
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\Calculator.pdb
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\Calculator.genruntimeconfig.cache
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\ref\Calculator.dll
+C:\Users\KIIT0001\Desktop\chubb-training\09-12-2026\csharp-copilot\Calculator\obj\Debug\net11.0-windows\Calculator.csproj.Up2Date
