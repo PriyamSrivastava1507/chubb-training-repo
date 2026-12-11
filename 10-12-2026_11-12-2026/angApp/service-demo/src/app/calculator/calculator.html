@@ -1,0 +1,26 @@
+<h2>Calculator:</h2>
+
+<div>
+  <label for="a">a: </label>
+  <br />
+  <input id="a" type="number" [(ngModel)]="a" />
+  <br />
+  <label for="b">b: </label>
+  <br />
+  <input id="b" type="number" [(ngModel)]="b" />
+</div>
+
+<p>
+  Result:
+  @if (result() !== null) {
+    {{ result() }}
+  } @else {
+    N/A
+  }
+</p>
+
+<button (click)="sum()">Add</button>
+<button (click)="subtract()">Subtract</button>
+<button (click)="mult()">Multiply</button>
+<button (click)="div()">Divide</button>
+<button (click)="reset()">Reset</button>

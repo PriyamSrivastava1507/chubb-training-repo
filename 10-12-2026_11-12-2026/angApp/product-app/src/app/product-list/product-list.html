@@ -1,0 +1,85 @@
+<h2>Product List:</h2>
+
+<button (click)="toggleProducts()">
+  {{ showProducts() ? 'Hide Products' : 'Show Products' }}
+</button>
+
+<button (click)="clearAllProducts()">Clear All Products</button>
+
+<hr />
+
+@if (showProducts()) {
+  <table>
+    <thead>
+      <tr>
+        <th>S. No.</th>
+        <th>Product Name</th>
+        <th>Price</th>
+        <th>Stock</th>
+        <th>Availability</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (product of products(); track product.id) {
+        <tr>
+          <td>{{ $index + 1 }}</td>
+          <td>{{ product.name }}</td>
+          <td>{{ product.price }}</td>
+          <td>{{ product.stock }}</td>
+          <td>
+            @if (product.stock >= 10) {
+              'In Stock'
+            } @else if (product.stock > 0) {
+              'Low Stock'
+            } @else {
+              'Out of Stock'
+            }
+          </td>
+          <td>
+            <button (click)="deleteProduct(product.id)">Delete</button>
+          </td>
+        </tr>
+      } @empty {
+        <tr>
+          <td colspan="6">No products available</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+} @else {
+  <p>Products are hidden</p>
+}
+
+<hr />
+
+<h2>Product Information</h2>
+
+<button (click)="changeCategory('Electronics')">Electronics</button>
+<button (click)="changeCategory('Clothing')">Clothing</button>
+<button (click)="changeCategory('Books')">Books</button>
+<button (click)="changeCategory('Home')">Home</button>
+<button (click)="changeCategory('Other')">Other</button>
+
+@switch (selectedCategory()) {
+  @case ('Electronics') {
+    <p>Electronics Category</p>
+  }
+
+  @case ('Clothing') {
+    <p>Clothing Category</p>
+  }
+
+  @case ('Books') {
+    <p>Books Category</p>
+  }
+
+  @case ('Home') {
+    <p>Home Category</p>
+  }
+
+  @default {
+    <p>Unknown Category</p>
+  }
+}
