@@ -11,16 +11,26 @@
   </thead>
   <tbody>
     @for (city of cities(); track $index) {
-      <tr>
-        <td>{{ $index + 1 }}</td>
-        <td>{{ city.name }}</td>
-        <td>
-          <button (click)="delete(city.name)">Delete</button>
-        </td>
-        <td>
-          <button (click)="toggleDisplay(city.name)">{{ city.display ? 'Hide' : 'Show' }}</button>
-        </td>
-      </tr>
+      @if (!city.display) {
+        <tr>
+          <td colspan="4">
+            City {{ city.name }} is hidden <button (click)="toggleDisplay(city.name)">Show</button>
+          </td>
+        </tr>
+      } @else {
+        <tr>
+          <td>{{ $index + 1 }}</td>
+          <td>{{ city.name }}</td>
+          <td>
+            <button (click)="delete(city.name)">Delete</button>
+          </td>
+          <td>
+            <button (click)="toggleDisplay(city.name)">{{ city.display ? 'Hide' : 'Show' }}</button>
+          </td>
+        </tr>
+      }
+    } @empty {
+      <p>No cities available.</p>
     }
   </tbody>
 </table>
