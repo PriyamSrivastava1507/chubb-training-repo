@@ -1,0 +1,30 @@
+/* Global styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --color-primary: #244638;
+  --color-secondary: #202522;
+  --color-accent: #A8B9A9;
+  --color-background: #FAF9F6;
+  --color-surface: #FFFFFF;
+  --color-text: #202522;
+  --color-muted: #64736A;
+  --color-border: #E9EDE8;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  overflow-x: hidden;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: 'Inter', sans-serif;
+}

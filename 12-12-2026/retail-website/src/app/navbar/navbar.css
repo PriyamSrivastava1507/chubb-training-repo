@@ -1,0 +1,352 @@
+/* NexusMart — premium minimalist navbar */
+:host {
+  display: block;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.site-header {
+  width: 100%;
+  background: #FAF9F6;
+  color: #202522;
+  font-family: 'Manrope', sans-serif;
+  border-bottom: 1px solid #E9EDE8;
+}
+
+.navbar {
+  width: min(1440px, 100%);
+  min-height: 88px;
+  margin: 0 auto;
+  padding: 16px 4.2%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+  color: #244638;
+  text-decoration: none;
+}
+
+.brand-icon {
+  width: 31px;
+  height: 31px;
+}
+
+.brand h1 {
+  margin: 0;
+  color: #202522;
+  font-size: 25px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -1.1px;
+}
+
+.navbar-search {
+  height: 46px;
+  width: min(390px, 30vw);
+  min-width: 190px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 6px 0 16px;
+  border: 1px solid #E5E7E2;
+  border-radius: 999px;
+  background: #FFFFFF;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.navbar-search:focus-within {
+  border-color: #8DA496;
+  box-shadow: 0 0 0 3px rgba(36, 70, 56, 0.08);
+}
+
+.navbar-search > svg {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 auto;
+  color: #64736A;
+}
+
+.navbar-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #202522;
+  font: 400 13px 'Inter', sans-serif;
+}
+
+.navbar-search input::placeholder {
+  color: #929A94;
+}
+
+.navbar-search button {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: #244638;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.navbar-search button:hover {
+  background: #193629;
+  transform: translateX(1px);
+}
+
+.navbar-search button svg {
+  width: 17px;
+  height: 17px;
+}
+
+.primary-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(15px, 2vw, 30px);
+  white-space: nowrap;
+}
+
+.primary-links a {
+  position: relative;
+  padding: 8px 0;
+  color: #343B36;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 180ms ease;
+}
+
+.primary-links a::after {
+  position: absolute;
+  right: 0;
+  bottom: 1px;
+  left: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: #244638;
+  content: '';
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 180ms ease;
+}
+
+.primary-links a:hover,
+.primary-links a.active {
+  color: #244638;
+}
+
+.primary-links a:hover::after,
+.primary-links a.active::after {
+  transform: scaleX(1);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex: 0 0 auto;
+}
+
+.icon-button {
+  position: relative;
+  width: 25px;
+  height: 32px;
+  display: inline-grid;
+  place-items: center;
+  color: #202522;
+  text-decoration: none;
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.icon-button:hover {
+  color: #244638;
+  transform: translateY(-2px);
+}
+
+.icon-button svg {
+  width: 22px;
+  height: 22px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -2px;
+  right: -8px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  background: #244638;
+  color: #FFFFFF;
+  font: 600 10px 'Inter', sans-serif;
+}
+
+.category-bar {
+  width: min(1440px, 100%);
+  min-height: 54px;
+  margin: 0 auto;
+  padding: 0 4.2%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-top: 1px solid #F0F0EC;
+}
+
+.category-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.1vw, 31px);
+  overflow-x: auto;
+  scrollbar-width: none;
+  white-space: nowrap;
+}
+
+.category-links::-webkit-scrollbar {
+  display: none;
+}
+
+.category-links a {
+  color: #59635C;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  transition: color 180ms ease;
+}
+
+.category-links a:hover {
+  color: #244638;
+}
+
+.delivery-info {
+  min-width: max-content;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-left: 22px;
+  border-left: 1px solid #E1E5DF;
+  color: #244638;
+}
+
+.delivery-info svg {
+  width: 21px;
+  height: 21px;
+}
+
+.delivery-info span {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.delivery-info small {
+  color: #7B847D;
+  font: 400 10px 'Inter', sans-serif;
+}
+
+.delivery-info strong {
+  color: #303A33;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Tablet */
+@media (max-width: 1050px) {
+  .navbar {
+    gap: 18px;
+  }
+
+  .navbar-search {
+    width: min(300px, 28vw);
+  }
+
+  .primary-links {
+    gap: 14px;
+  }
+
+  .primary-links a {
+    font-size: 12px;
+  }
+
+  .category-links {
+    gap: 17px;
+  }
+
+  .delivery-info {
+    padding-left: 14px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .navbar {
+    min-height: auto;
+    padding: 16px 5%;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 15px;
+  }
+
+  .brand h1 {
+    font-size: 22px;
+  }
+
+  .brand-icon {
+    width: 27px;
+    height: 27px;
+  }
+
+  .navbar-search {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .primary-links {
+    display: none;
+  }
+
+  .nav-actions {
+    gap: 13px;
+  }
+
+  .account-button {
+    display: none;
+  }
+
+  .category-bar {
+    min-height: 48px;
+    padding: 0 5%;
+    gap: 15px;
+  }
+
+  .category-links {
+    gap: 20px;
+  }
+
+  .category-links a {
+    font-size: 11px;
+  }
+
+  .delivery-info {
+    display: none;
+  }
+}
