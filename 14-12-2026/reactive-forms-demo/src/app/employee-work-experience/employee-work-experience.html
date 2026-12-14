@@ -1,0 +1,53 @@
+<h2>Employee Work Experience Management</h2>
+
+<form [formGroup]="workExperienceForm" (ngSubmit)="submitOrder()">
+  <br />
+  <label for="name">Name:</label>
+  <input id="name" type="text" formControlName="name" />
+  <br />
+  <label for="email">Email:</label>
+  <input id="email" type="text" formControlName="email" />
+  <br />
+  <br />
+  <h3>Work Experience</h3>
+  <div formArrayName="workExperience">
+    @for (experience of workExperience.controls; track experience) {
+      <div [formGroupName]="$index">
+        <label for="company-{{ $index + 1 }}">Company {{ $index + 1 }}:</label>
+        <input id="company-{{ $index + 1 }}" type="text" formControlName="companyName" />
+        <br />
+        <br />
+        <label for="designation-{{ $index + 1 }}">Designation {{ $index + 1 }}:</label>
+        <input id="designation-{{ $index + 1 }}" type="text" formControlName="designation" />
+        <br />
+        <br />
+        <label for="years-{{ $index + 1 }}">Years of Experience {{ $index + 1 }}:</label>
+        <input id="years-{{ $index + 1 }}" type="number" formControlName="yearsOfExperience" />
+        <br />
+        <br />
+        <label for="salary-{{ $index + 1 }}">Previous Salary {{ $index + 1 }}:</label>
+        <input id="salary-{{ $index + 1 }}" type="number" formControlName="previousSalary" />
+        <br />
+        <br />
+        <button type="button" (click)="removeWorkExperience($index)">Remove</button>
+        <br />
+        <br />
+        <hr />
+      </div>
+    } @empty {
+      <p>No work experience added yet.</p>
+    }
+  </div>
+
+  <button type="button" (click)="addWorkExperience()">Add Work Experience</button>
+  <br />
+  <p>Total Work Experience: {{ totalWorkExperience }} years</p>
+  <p>Total Companies: {{ totalCompanies }}</p>
+  <br />
+  <br />
+  <button type="submit" [disabled]="!workExperienceForm.valid">Submit</button>
+</form>
+
+<h3>Live Form Data</h3>
+
+<pre>{{ workExperienceForm.value | json }}</pre>
