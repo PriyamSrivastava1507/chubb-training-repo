@@ -1,0 +1,18 @@
+<h2>Edit Product Details</h2>
+
+@if (!product) {
+  <p>Product not found.</p>
+} @else {
+  <form>
+    <label for="name">Name:</label>
+    <input id="name" type="text" [(ngModel)]="product.name" name="name" />
+    <br />
+    <br />
+    <label for="price">Price:</label>
+    <input id="price" type="number" [(ngModel)]="product.price" name="price" />
+    <br />
+    <br />
+    <button type="button" (click)="update()">Update</button>
+    <button type="button" (click)="cancel()">Cancel</button>
+  </form>
+}

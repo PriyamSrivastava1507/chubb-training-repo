@@ -1,0 +1,49 @@
+<h2>Products</h2>
+<hr />
+
+<div>
+  <h3>Add Product</h3>
+  <form>
+    <label for="id">ID:</label>
+    <input type="number" id="id" [(ngModel)]="newProduct.id" name="id" />
+    <br />
+    <br />
+    <label for="name">Name:</label>
+    <input type="text" id="name" [(ngModel)]="newProduct.name" name="name" />
+    <br />
+    <br />
+    <label for="price">Price:</label>
+    <input type="number" id="price" [(ngModel)]="newProduct.price" name="price" />
+    <br />
+    <br />
+    <button type="button" (click)="addProduct(newProduct)">Add Product</button>
+  </form>
+  <br />
+</div>
+
+<hr />
+
+<table>
+  <thead>
+    <tr>
+      <th>S. No.</th>
+      <th>Name</th>
+      <th>Price</th>
+      <th>View Details</th>
+      <th>Edit</th>
+      <th>Delete</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (product of products(); track product.id) {
+      <tr>
+        <td>{{ $index + 1 }}</td>
+        <td>{{ product.name }}</td>
+        <td>{{ product.price }}</td>
+        <td><a [routerLink]="['/products', product.id]">View Details</a></td>
+        <td><button type="button" (click)="goToEdit(product.id)">Edit</button></td>
+        <td><button type="button" (click)="deleteProduct(product.id)">Delete</button></td>
+      </tr>
+    }
+  </tbody>
+</table>
