@@ -1,0 +1,31 @@
+<h2>Products List</h2>
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Stock</th>
+      <th>Status</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (p of products; track p.id) {
+      <tr>
+        <td>{{ p.id }}</td>
+        <td>{{ p.name }}</td>
+        <td>{{ p.stock }}</td>
+        @if (p.stock >= 5) {
+          <td style="color: green">In Stock</td>
+        } @else if (p.stock >= 1) {
+          <td style="color: orange">Low Stock</td>
+        } @else {
+          <td style="color: red">Out of Stock</td>
+        }
+        <td>
+          <button [disabled]="p.stock === 0">Purchase</button>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

@@ -1,0 +1,26 @@
+<h2>City List</h2>
+<button (click)="clearAll()">Clear All</button>
+<table>
+  <thead>
+    <tr>
+      <th>S. No.</th>
+      <th>City</th>
+      <th>Actions</th>
+      <th>Show/Hide</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (city of cities(); track $index) {
+      <tr>
+        <td>{{ $index + 1 }}</td>
+        <td>{{ city.name }}</td>
+        <td>
+          <button (click)="delete(city.name)">Delete</button>
+        </td>
+        <td>
+          <button (click)="toggleDisplay(city.name)">{{ city.display ? 'Hide' : 'Show' }}</button>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

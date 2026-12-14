@@ -1,0 +1,40 @@
+<h2>Day of the Week</h2>
+
+<form>
+  <label for="day">Enter day number:</label>
+  <input type="number" id="day" [(ngModel)]="day" name="day" />
+</form>
+
+@if (!day) {
+  <p>Please enter a day number.</p>
+} @else {
+  <p>
+    The day of the week is:
+    @switch (day) {
+      @case (1) {
+        Sunday
+      }
+      @case (2) {
+        Monday
+      }
+      @case (3) {
+        Tuesday
+      }
+      @case (4) {
+        Wednesday
+      }
+      @case (5) {
+        Thursday
+      }
+      @case (6) {
+        Friday
+      }
+      @case (7) {
+        Saturday
+      }
+      @default {
+        Invalid day number
+      }
+    }
+  </p>
+}

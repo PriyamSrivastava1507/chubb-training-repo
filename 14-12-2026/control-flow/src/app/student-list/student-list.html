@@ -1,0 +1,34 @@
+<h2>Students</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>S. No.</th>
+      <th>Name</th>
+      <th>Marks</th>
+      <th>Grade</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (s of students; track s.name) {
+      <tr>
+        <td>{{ $index + 1 }}</td>
+        <td>{{ s.name }}</td>
+        <td>{{ s.marks }}</td>
+        <td>
+          @if (s.marks >= 90) {
+            A+
+          } @else if (s.marks >= 75) {
+            A
+          } @else if (s.marks >= 60) {
+            B
+          } @else if (s.marks >= 35) {
+            C
+          } @else {
+            Fail
+          }
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>
