@@ -1,0 +1,64 @@
+<h2>Post Management</h2>
+
+<button (click)="loadPosts()">Load Posts</button>
+<button (click)="addPost()">Add Post</button>
+
+<p style="color: green">{{ message() }}</p>
+
+<div>
+  @for (post of posts(); track post.id) {
+    <div>
+      <hr />
+      <h4>{{ post.title }}</h4>
+      <p>{{ post.body }}</p>
+      <p>User ID: {{ post.userId }}</p>
+      <button (click)="updatePost(post)">Update Post</button>
+      <button (click)="updatePostTitle(post)">Update Title</button>
+      <button (click)="deletePost(post.id)">Delete Post</button>
+      <hr />
+    </div>
+  }
+</div>
+
+<br />
+<br />
+
+<h3>Query Post by ID</h3>
+<br />
+<input type="number" [(ngModel)]="postQueryId" placeholder="Enter Post ID" />
+<button (click)="loadPostById(postQueryId)">Load Post</button>
+<br />
+@if (postQueryResultById(); as post) {
+  <div>
+    <h4>{{ post.title }}</h4>
+    <p>{{ post.body }}</p>
+    <p>User ID: {{ post.userId }}</p>
+  </div>
+} @else {
+  <p>No post found with the given ID.</p>
+}
+
+<hr />
+<br />
+<br />
+
+<h3>Query Posts by User ID</h3>
+<br />
+<input type="number" [(ngModel)]="postQueryUserId" placeholder="Enter User ID" />
+<button (click)="loadPostsByUserId(postQueryUserId)">Load Posts</button>
+<br />
+@if (postQueryResultByUserId() && postQueryResultByUserId().length > 0) {
+  <div>
+    @for (post of postQueryResultByUserId(); track post.id) {
+      <div>
+        <hr />
+        <h4>{{ post.title }}</h4>
+        <p>{{ post.body }}</p>
+        <p>User ID: {{ post.userId }}</p>
+        <hr />
+      </div>
+    }
+  </div>
+} @else {
+  <p>No posts found for the given User ID.</p>
+}
