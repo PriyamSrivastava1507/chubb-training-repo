@@ -1,0 +1,21 @@
+<h2>Live Cricket Score</h2>
+<hr />
+<p>{{ cricketScore$ | async }}</p>
+<button (click)="increaseScore(1)">Add 1 Run</button>
+<button (click)="increaseScore(2)">Add 2 Runs</button>
+<button (click)="increaseScore(4)">Add 4 Runs</button>
+<button (click)="increaseScore(6)">Add 6 Runs</button>
+<br />
+<button (click)="resetScore()">Reset Score</button>
+<hr />
+<br />
+<h3>User 1</h3>
+<p>{{ isSubscribedUser1() ? 'Subscribed' : 'Not Subscribed' }}</p>
+<button (click)="subscribeUser1()" [disabled]="isSubscribedUser1()">Subscribe User 1</button>
+<button (click)="unsubscribeUser1()" [disabled]="!isSubscribedUser1()">Unsubscribe User 1</button>
+<hr />
+<br />
+<h3>User 2</h3>
+<p>{{ isSubscribedUser2() ? 'Subscribed' : 'Not Subscribed' }}</p>
+<button (click)="subscribeUser2()" [disabled]="isSubscribedUser2()">Subscribe User 2</button>
+<button (click)="unsubscribeUser2()" [disabled]="!isSubscribedUser2()">Unsubscribe User 2</button>
