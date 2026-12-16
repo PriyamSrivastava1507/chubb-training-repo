@@ -1,0 +1,27 @@
+<h2>Shopping Cart</h2>
+
+<br />
+<hr />
+<br />
+
+<p>Current Cart Count: {{ itemCount() }}</p>
+<button (click)="addItemToCart()">Add Item</button>
+<button (click)="removeItemFromCart()">Remove Item</button>
+
+<br />
+<hr />
+<br />
+
+<h3>Cart Subscriptions</h3>
+<hr />
+<br />
+<h4>Cart 1</h4>
+<p>{{ isCart1Subscribed() ? 'Subscribed' : 'Not Subscribed' }}</p>
+<button (click)="subscribeCart1()">Subscribe Cart 1</button>
+<button (click)="unsubscribeCart1()">Unsubscribe Cart 1</button>
+
+<br />
+<h4>Cart 2</h4>
+<p>{{ isCart2Subscribed() ? 'Subscribed' : 'Not Subscribed' }}</p>
+<button (click)="subscribeCart2()">Subscribe Cart 2</button>
+<button (click)="unsubscribeCart2()">Unsubscribe Cart 2</button>
