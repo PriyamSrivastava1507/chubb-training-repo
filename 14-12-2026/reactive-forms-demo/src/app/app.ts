@@ -7,11 +7,17 @@ import { PurchaseOrder } from './purchase-order/purchase-order';
 import { EmployeeWorkExperience } from './employee-work-experience/employee-work-experience';
 import { AcountRegistration } from './acount-registration/acount-registration';
 import { RxjsDemo } from './rxjs-demo/rxjs-demo';
+import { StockMarket } from './stock-market/stock-market';
+import { DestroyHook } from './destroy-hook/destroy-hook';
+import { CountdownTimer } from './countdown-timer/countdown-timer';
+import { RxjsPractice } from './rxjs-practice/rxjs-practice';
+import { SubscriberDemo } from './subscriber-demo/subscriber-demo';
+import { ShoppingCartSubjectDemo } from './shopping-cart-subject-demo/shopping-cart-subject-demo';
 
 @Component({
-  imports: [RouterOutlet, ReactiveEmployee, EmployeeSkills, CustomerForm, PurchaseOrder, EmployeeWorkExperience, AcountRegistration, RxjsDemo],
+  imports: [ShoppingCartSubjectDemo],
   selector: 'app-root',
-  styleUrl: './app.css',
+  styleUrl: './app.css',  
   templateUrl: './app.html',
 })
 export class App {
