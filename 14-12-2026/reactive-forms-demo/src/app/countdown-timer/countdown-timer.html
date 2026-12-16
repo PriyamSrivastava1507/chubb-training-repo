@@ -1,0 +1,15 @@
+<h1>Observable Counter</h1>
+
+<h2>
+  @if (counter() >= 0 && counter() <= 9) {
+    00:00:0{{ counter() }}
+  } @else {
+    00:00:{{ counter() }}
+  }
+</h2>
+
+<button (click)="startCountdown()">Start</button>
+
+<button (click)="stopCountdown()">Stop</button>
+
+<button (click)="resetCountdown()">Reset</button>
