@@ -1,6 +1,7 @@
 import { HttpInterceptorFn } from '@angular/common/http';
 
 export const headerInterceptor: HttpInterceptorFn = (req, next) => {
+  console.log('Entering Header Interceptor');
 
   const modifiedRequest = req.clone({ // request object is immutable, so we need to clone it and modify the clone
 

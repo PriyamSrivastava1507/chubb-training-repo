@@ -7,6 +7,8 @@ import { tap } from 'rxjs';
 
 export const loggingInterceptor: HttpInterceptorFn = (req, next) => {
 
+  console.log('Entering Logging Interceptor');
+
   console.log('Request URL:', req.url);
 
   console.log('Request Method:', req.method);

@@ -5,13 +5,14 @@ import { provideHttpClient, withInterceptors } from '@angular/common/http';
 import { loggingInterceptor } from './logging-interceptor';
 import { headerInterceptor } from './header-interceptor-interceptor';
 import { errorInterceptor } from './error-interceptor';
+import { performanceInterceptor } from './performance-interceptor';
 
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
     provideRouter(routes),
     provideHttpClient(
-      withInterceptors([loggingInterceptor, headerInterceptor, errorInterceptor])
+      withInterceptors([loggingInterceptor, headerInterceptor, errorInterceptor, performanceInterceptor])
     )
   ]
 };
