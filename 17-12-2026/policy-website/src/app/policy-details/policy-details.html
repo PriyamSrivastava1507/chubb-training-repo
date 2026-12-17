@@ -1,0 +1,11 @@
+<h2>Policy Details</h2>
+
+@if (policy) {
+  <p><strong>ID:</strong> {{ policy.id }}</p>
+  <p><strong>Name:</strong> {{ policy.name }}</p>
+  <p><strong>Description:</strong> {{ policy.description }}</p>
+  <p><strong>Premium:</strong> {{ policy.premium }}</p>
+  <button (click)="goToPolicies()">Back</button>
+} @else {
+  <p>Policy not found.</p>
+}

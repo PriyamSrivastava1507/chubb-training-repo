@@ -1,0 +1,13 @@
+<h2>Our policies</h2>
+
+@for (policy of policies(); track policy.id) {
+  <div>
+    <h3>{{ policy.name }}</h3>
+    <p>{{ policy.description }}</p>
+    <p>Premium: {{ policy.premium }}</p>
+    <a [routerLink]="['/policy-details', policy.id]">More Details</a>
+    <br />
+    <br />
+    <button>Buy Now</button>
+  </div>
+}
