@@ -4,6 +4,7 @@ import { LibraryService } from './library-service';
 describe('LibraryService', () => {
   let service: LibraryService;
 
+  //runs before every test (it block), so the component is re-initialized before every test
   beforeEach(() => {
     TestBed.configureTestingModule({});
     service = TestBed.inject(LibraryService);
