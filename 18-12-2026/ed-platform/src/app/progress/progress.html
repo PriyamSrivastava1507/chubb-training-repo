@@ -1,9 +1,0 @@
-<h3>Progress</h3>
-<hr />
-
-@for (userCourse of userCoursesInfo; track userCourse.courseId) {
-  <p>Course ID: {{ userCourse.courseId }}</p>
-  <p>{{ userCourses.find((uc) => uc.courseId === userCourse.courseId)?.courseName }}</p>
-  <p>Progress: {{ userCourse.progress }}%</p>
-  <br />
-}
