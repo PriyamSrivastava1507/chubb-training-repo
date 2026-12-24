@@ -1,0 +1,25 @@
+﻿<h1>Student Details</h1>
+
+@* @{
+	var studentList = ViewData["Students"] as List<String>;
+}
+
+@if (studentList is { Count: >0 } students)
+{
+	@foreach (var s in students)
+	{
+		<p>Name: @s</p>
+	}
+} *@
+
+@* <p>Name: @ViewBag.Name</p>
+<p>Age: @ViewBag.Age</p>
+<p>Course: @ViewBag.Course</p>
+<p>Marks: @ViewBag.Marks</p> *@
+
+<ul>
+@foreach (var student in ViewBag.Students)
+{
+	<li>Name: @student</li>
+}
+</ul>

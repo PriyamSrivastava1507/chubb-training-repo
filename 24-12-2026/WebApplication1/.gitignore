@@ -1,0 +1,136 @@
+
+# ==========================================
+# Visual Studio
+# ==========================================
+.vs/
+**/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.vspscc
+*.vssscc
+*.vsidx
+
+# ==========================================
+# Build Outputs
+# ==========================================
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+out/
+artifacts/
+
+# ==========================================
+# .NET / NuGet
+# ==========================================
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nupkg
+*.snupkg
+.nuget/
+
+# ==========================================
+# Visual Studio Code
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+
+# ==========================================
+# JetBrains Rider
+# ==========================================
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# ==========================================
+# Logs and Temporary Files
+# ==========================================
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.old
+*.cache
+*.swp
+*.swo
+~*
+
+# ==========================================
+# Environment Variables / Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+# ==========================================
+# Test Results
+# ==========================================
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+
+# ==========================================
+# Database Files
+# ==========================================
+*.mdf
+*.ldf
+*.db-shm
+*.db-wal
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# Publish / Deployment
+# ==========================================
+publish/
+[Pp]ublish/
+*.publish.xml
+*.azurePubxml
+*.pubxml
+*.publishproj
+
+# ==========================================
+# Frontend / Node.js (if applicable)
+# ==========================================
+node_modules/
+dist/
+.next/
+.nuxt/
+.svelte-kit/
+.parcel-cache/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+*.pid
+*.seed
+*.stackdump
