@@ -1,0 +1,13 @@
+<h1>IT Helpdesk Portal</h1>
+<br />
+<nav>
+  <a routerLink="/home">Home</a> | <a routerLink="/dashboard">Dashboard</a> &nbsp;
+  @if (role() === 'admin') {
+    | <a routerLink="/admin">Admin</a> &nbsp;
+  }
+  @if (isLoggedIn()) {
+    <button (click)="logout()">Logout</button>
+  }
+</nav>
+
+<router-outlet></router-outlet>

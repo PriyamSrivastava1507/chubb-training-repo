@@ -1,0 +1,6 @@
+@if (currentUser(); as user) {
+  <p>Name: {{ user.name }}</p>
+  <p>Email: {{ user.email }}</p>
+} @else {
+  <p>No user is currently logged in.</p>
+}
