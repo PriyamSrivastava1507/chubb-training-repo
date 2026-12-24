@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\KIIT0001\\Desktop\\dotnet\\Exception\\Exception.csproj",
+      "projectUniqueName": "C:\\Users\\KIIT0001\\Desktop\\chubb-training\\23-12-2026\\Exception\\Exception.csproj",
       "projectName": "Exception",
-      "projectPath": "C:\\Users\\KIIT0001\\Desktop\\dotnet\\Exception\\Exception.csproj",
+      "projectPath": "C:\\Users\\KIIT0001\\Desktop\\chubb-training\\23-12-2026\\Exception\\Exception.csproj",
       "packagesPath": "C:\\Users\\KIIT0001\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\KIIT0001\\Desktop\\dotnet\\Exception\\obj\\",
+      "outputPath": "C:\\Users\\KIIT0001\\Desktop\\chubb-training\\23-12-2026\\Exception\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

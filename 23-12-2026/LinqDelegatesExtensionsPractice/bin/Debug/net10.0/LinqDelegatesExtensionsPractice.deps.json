@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "LinqDelegatesExtensionsPractice/1.0.0": {
+        "runtime": {
+          "LinqDelegatesExtensionsPractice.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LinqDelegatesExtensionsPractice/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

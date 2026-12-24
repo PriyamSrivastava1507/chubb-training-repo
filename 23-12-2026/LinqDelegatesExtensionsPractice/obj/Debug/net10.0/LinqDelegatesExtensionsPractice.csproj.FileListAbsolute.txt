@@ -1,0 +1,16 @@
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\bin\Debug\net10.0\LinqDelegatesExtensionsPractice.exe
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\bin\Debug\net10.0\LinqDelegatesExtensionsPractice.deps.json
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\bin\Debug\net10.0\LinqDelegatesExtensionsPractice.runtimeconfig.json
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\bin\Debug\net10.0\LinqDelegatesExtensionsPractice.runtimeconfig.dev.json
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\bin\Debug\net10.0\LinqDelegatesExtensionsPractice.dll
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\bin\Debug\net10.0\LinqDelegatesExtensionsPractice.pdb
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\obj\Debug\net10.0\LinqDelegatesExtensionsPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\obj\Debug\net10.0\LinqDelegatesExtensionsPractice.AssemblyInfoInputs.cache
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\obj\Debug\net10.0\LinqDelegatesExtensionsPractice.AssemblyInfo.cs
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\obj\Debug\net10.0\LinqDelegatesExtensionsPractice.csproj.CoreCompileInputs.cache
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\obj\Debug\net10.0\LinqDelegatesExtensionsPractice.dll
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\obj\Debug\net10.0\refint\LinqDelegatesExtensionsPractice.dll
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\obj\Debug\net10.0\LinqDelegatesExtensionsPractice.pdb
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\obj\Debug\net10.0\LinqDelegatesExtensionsPractice.genruntimeconfig.cache
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\obj\Debug\net10.0\ref\LinqDelegatesExtensionsPractice.dll
+C:\Users\KIIT0001\Desktop\dotnet\LinqDelegatesExtensionsPractice\obj\Debug\net10.0\LinqDele.7956399E.Up2Date
