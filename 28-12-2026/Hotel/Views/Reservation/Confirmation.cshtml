@@ -1,0 +1,17 @@
+﻿
+<h1>Hotel Reservation Confirmation</h1>
+
+<p>
+    Booking Message:
+    @(TempData["BookingMessage"] ?? "Message not available")
+</p>
+
+<p>
+    Hotel Name:
+    @(ViewData["HotelName"] ?? "Not retained")
+</p>
+
+<p>
+    Room Type:
+    @(ViewBag.RoomType ?? "Not retained")
+</p>

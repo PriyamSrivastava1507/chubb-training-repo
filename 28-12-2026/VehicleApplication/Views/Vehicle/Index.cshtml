@@ -1,0 +1,35 @@
+﻿@model List<VehicleApplication.Models.Vehicle>
+
+<h1>Vehicle Management</h1>
+
+<h3>Total Vehicles: @Model.Count</h3>
+
+<a asp-controller="Vehicle"
+   asp-action="ExpensiveVehicles">
+    View Vehicles Above ₹2,00,000
+</a>
+
+<table border="1" cellpadding="10">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Brand</th>
+            <th>Model</th>
+            <th>Manufacturing Year</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var vehicle in Model)
+        {
+            <tr>
+                <td>@vehicle.Id</td>
+                <td>@vehicle.Brand</td>
+                <td>@vehicle.ModelName</td>
+                <td>@vehicle.ManufacturingYear</td>
+                <td>₹@vehicle.Price</td>
+            </tr>
+        }
+    </tbody>
+</table>
