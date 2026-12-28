@@ -1,57 +1,37 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using MvcDemo.Models;
+using WebApplication1.Models;
 
-namespace WebApplication1.Controllers
+public class StudentController : Controller
 {
-    public class StudentController : Controller
+    public IActionResult Index()
     {
-        ////default action, shown on web as localhost:5090/student - index or default page
-        //public string Index()
-        //{
-        //    return "This is a student's page";
-        //}
-
-        ////action, shown on web as localhost:5090/student/firstname
-        //public string FirstName()
-        //{
-        //    return "Priyam";
-        //}
-
-        ////action, shown on web as localhost:5090/student/firstname
-        //public string LastName()
-        //{
-        //    return "Srivastava";
-        //}
-
-        public IActionResult Index()
+        Student student = new Student
         {
-            //ViewData["Name"] = "Rahul";
-            //ViewData["Age"] = 22;
-            //ViewData["Course"] = "Computer Science";
-            //ViewData["Marks"] = 85;
+            Id = 101,
+            Name = "Rahul",
+            Course = "C#",
+            Marks = 85
+        };
 
+        return View(student);
+    }
 
-            //List<string> students = ["A", "B", "C",  "D", "E", "F"];
-            //ViewData["Students"] = students;
+    [HttpGet]
+    public IActionResult Create()
+    {
+        return View();
+    }
 
-            //ViewBag.Name = "Rahul";
-            //ViewBag.Age = 22;
-            //ViewBag.Course = "Computer Science";
-            //ViewBag.Marks = 85;
-
-            List<string> students = ["A", "B", "C", "D", "E", "F"];
-            ViewBag.Students = students;
-
-            return View();
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public IActionResult Create(Student student)
+    {
+        if (ModelState.IsValid)
+        {
+            return View("Details", student);
         }
 
-        public IActionResult FirstName()
-        {
-            return View();
-        }
-
-        public IActionResult LastName()
-        {
-            return View();
-        }
+        return View(student);
     }
 }
