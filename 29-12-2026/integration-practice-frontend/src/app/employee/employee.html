@@ -1,0 +1,23 @@
+<h2>Employee List</h2>
+
+@if (message() !== '') {
+  <p>{{ message() }}</p>
+}
+
+@if (employees().length > 0) {
+  @for (emp of employees(); track emp.id) {
+    <h3>Employee: {{ $index + 1 }}</h3>
+    <p>First Name: {{ emp.firstName }}</p>
+    <p>Last Name: {{ emp.lastName }}</p>
+    <p>Department: {{ emp.department }}</p>
+    <p>Salary: {{ emp.salary }}</p>
+    <br />
+    <br />
+    <a routerLink="/employee/{{ emp.id }}">Details</a>
+    <br />
+    <a>Edit</a>
+    <br />
+    <br />
+    <button (click)="deleteEmployee(emp.id)">Delete</button>
+  }
+}

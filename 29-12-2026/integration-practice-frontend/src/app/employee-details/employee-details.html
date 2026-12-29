@@ -1,0 +1,10 @@
+<h1>Employee Details</h1>
+@if (employee(); as emp) {
+  <p>ID: {{ emp.id }}</p>
+  <p>First Name: {{ emp.firstName }}</p>
+  <p>Last Name: {{ emp.lastName }}</p>
+  <p>Department: {{ emp.department }}</p>
+  <p>Salary: {{ emp.salary }}</p>
+} @else {
+  <p>Loading employee details...</p>
+}

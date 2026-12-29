@@ -1,0 +1,6 @@
+@IntegrationPracticeAPIApplication_HostAddress = http://localhost:5188
+
+GET {{IntegrationPracticeAPIApplication_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
