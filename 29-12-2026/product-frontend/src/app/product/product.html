@@ -1,0 +1,52 @@
+<div class="page-header">
+  <div>
+    <h1>Products</h1>
+    <p>Manage your product inventory.</p>
+  </div>
+
+  <a routerLink="/products/add" class="add-button"> + Add Product </a>
+</div>
+
+@if (message() !== '') {
+  <p class="message">{{ message() }}</p>
+}
+
+@if (loading()) {
+  <p class="status">Loading products...</p>
+} @else if (products().length === 0) {
+  <div class="empty-state">
+    <h2>No products found</h2>
+    <p>Add your first product to get started.</p>
+  </div>
+} @else {
+  <div class="product-grid">
+    @for (product of products(); track product.id) {
+      <div class="product-card">
+        <img [src]="product.thumbnail" [alt]="product.title" class="product-image" />
+
+        <div class="product-info">
+          <span class="category">{{ product.category }}</span>
+
+          <h3>{{ product.title }}</h3>
+
+          <p class="description">
+            {{ product.description }}
+          </p>
+
+          <div class="product-meta">
+            <strong>₹{{ product.price }}</strong>
+            <span>Stock: {{ product.stock }}</span>
+          </div>
+
+          <div class="actions">
+            <a [routerLink]="['/products', product.id]" class="view-button"> View </a>
+
+            <a [routerLink]="['/products/edit', product.id]" class="edit-button"> Edit </a>
+
+            <button class="delete-button" (click)="deleteProduct(product.id!)">Delete</button>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+}

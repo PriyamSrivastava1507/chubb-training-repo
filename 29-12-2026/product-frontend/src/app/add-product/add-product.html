@@ -1,0 +1,111 @@
+<div class="form-container">
+  <div class="form-header">
+    <h1>{{ isEditMode() ? 'Edit Product' : 'Add Product' }}</h1>
+
+    <p>
+      {{
+        isEditMode()
+          ? 'Update the existing product details.'
+          : 'Enter the details to add a new product.'
+      }}
+    </p>
+  </div>
+
+  @if (loading()) {
+    <p>Loading product details...</p>
+  } @else {
+    <form #productForm="ngForm" (ngSubmit)="saveProduct()">
+      <div class="form-group">
+        <label for="title">Product Name</label>
+
+        <input
+          id="title"
+          type="text"
+          name="title"
+          [(ngModel)]="product.title"
+          required
+          minlength="3"
+          placeholder="Enter product name"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="description">Description</label>
+
+        <textarea
+          id="description"
+          name="description"
+          [(ngModel)]="product.description"
+          rows="4"
+          placeholder="Enter product description"
+        ></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="category">Category</label>
+
+        <input
+          id="category"
+          type="text"
+          name="category"
+          [(ngModel)]="product.category"
+          required
+          placeholder="e.g. smartphones"
+        />
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="price">Price (₹)</label>
+
+          <input
+            id="price"
+            type="number"
+            name="price"
+            [(ngModel)]="product.price"
+            required
+            min="0"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="stock">Stock</label>
+
+          <input
+            id="stock"
+            type="number"
+            name="stock"
+            [(ngModel)]="product.stock"
+            required
+            min="0"
+          />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="thumbnail">Thumbnail URL</label>
+
+        <input
+          id="thumbnail"
+          type="url"
+          name="thumbnail"
+          [(ngModel)]="product.thumbnail"
+          required
+          placeholder="https://example.com/image.jpg"
+        />
+      </div>
+
+      @if (message() !== '') {
+        <p class="error-message">{{ message() }}</p>
+      }
+
+      <div class="form-actions">
+        <button type="submit" class="submit-button" [disabled]="productForm.invalid">
+          {{ isEditMode() ? 'Update Product' : 'Add Product' }}
+        </button>
+
+        <a routerLink="/products" class="cancel-button"> Cancel </a>
+      </div>
+    </form>
+  }
+</div>

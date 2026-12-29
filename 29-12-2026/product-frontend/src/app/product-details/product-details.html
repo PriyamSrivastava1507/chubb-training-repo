@@ -1,0 +1,52 @@
+<div class="details-container">
+  <a routerLink="/products" class="back-link"> ← Back to Products </a>
+
+  @if (loading()) {
+    <p class="status">Loading product details...</p>
+  } @else if (product()) {
+    <div class="product-details">
+      <div class="image-section">
+        <img [src]="product()!.thumbnail" [alt]="product()!.title" />
+      </div>
+
+      <div class="info-section">
+        <span class="category">
+          {{ product()!.category }}
+        </span>
+
+        <h1>{{ product()!.title }}</h1>
+
+        <p class="description">
+          {{ product()!.description }}
+        </p>
+
+        <div class="price">₹{{ product()!.price }}</div>
+
+        <div class="stock">
+          @if (product()!.stock > 0) {
+            <span class="in-stock"> In Stock </span>
+          } @else {
+            <span class="out-of-stock"> Out of Stock </span>
+          }
+
+          <span>{{ product()!.stock }} units available</span>
+        </div>
+
+        <div class="product-id">Product ID: {{ product()!.id }}</div>
+
+        <div class="actions">
+          <a [routerLink]="['/products/edit', product()!.id]" class="edit-button"> Edit Product </a>
+
+          <a routerLink="/products" class="back-button"> Back to List </a>
+        </div>
+      </div>
+    </div>
+  } @else {
+    <div class="error-state">
+      <h2>Product Not Found</h2>
+      <p>{{ message() }}</p>
+
+      <a routerLink="/products" class="back-button"> Return to Products </a>
+    </div>
+  }
+</div>
